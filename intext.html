@@ -3,136 +3,52 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Student Verification Portal</title>
+
+<title>Online Degree/DMC Verification</title>
 
 <style>
+
 body{
-    font-family: Arial, sans-serif;
-    background:#f2f2f2;
     margin:0;
     padding:0;
+    background:#f2f2f2;
+    font-family:Arial, sans-serif;
 }
 
-.topbar{
-    background:#7d1f1f;
+.header{
+    background:#6e1b1b;
     color:white;
-    padding:14px 20px;
-    font-size:18px;
+    text-align:center;
+    padding:18px;
+    font-size:24px;
     font-weight:bold;
+    box-shadow:0 2px 8px rgba(0,0,0,0.2);
 }
 
 .container{
-    width:900px;
-    margin:30px auto;
-    background:white;
-    padding:40px;
-    box-shadow:0 0 10px rgba(0,0,0,0.2);
-}
-
-.university{
-    text-align:center;
-    line-height:1.6;
-}
-
-.logo{
-    width:90px;
-    height:90px;
-    border-radius:50%;
-    background:#ddd;
-    margin:15px auto;
-}
-
-.info{
-    margin-top:30px;
-    font-size:16px;
-}
-
-.info div{
-    margin:8px 0;
-}
-
-table{
-    width:100%;
-    border-collapse:collapse;
-    margin-top:30px;
-}
-
-table th,
-table td{
-    border:1px solid #444;
-    padding:10px;
-    text-align:left;
-}
-
-table th{
-    background:#efefef;
-}
-
-.footer{
-    margin-top:40px;
     display:flex;
-    justify-content:space-between;
+    justify-content:center;
+    padding:30px;
 }
 
-.qr{
-    width:120px;
+.container img{
+    width:900px;
+    max-width:100%;
+    box-shadow:0 0 15px rgba(0,0,0,0.25);
+    border-radius:6px;
 }
+
 </style>
 </head>
 
 <body>
 
-<div class="topbar">
+<div class="header">
     Online Degree / DMC Verification
 </div>
 
 <div class="container">
-
-    <div class="university">
-        <h2>Demo Technical University</h2>
-        <div class="logo"></div>
-        <h3>Grade Sheet</h3>
-        <p>Bachelor of Pharmacy - First Semester</p>
-    </div>
-
-    <div class="info">
-        <div><b>Roll No:</b> 2132577</div>
-        <div><b>Name:</b> MD ASIF IQUBAL</div>
-        <div><b>Father's Name:</b> MD SALAHUDDIN AHMAD</div>
-    </div>
-
-    <table>
-        <tr>
-            <th>Subject Code</th>
-            <th>Subject</th>
-            <th>Credits</th>
-            <th>Grade</th>
-        </tr>
-
-        <tr>
-            <td>BP-101T</td>
-            <td>Human Anatomy</td>
-            <td>4</td>
-            <td>A</td>
-        </tr>
-
-        <tr>
-            <td>BP-102T</td>
-            <td>Pharmaceutical Analysis</td>
-            <td>4</td>
-            <td>B</td>
-        </tr>
-    </table>
-
-    <div class="footer">
-        <div>
-            <b>SGPA:</b> 8.21
-        </div>
-
-        <img class="qr"
-        src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=verification">
-    </div>
-
+    <img src="marksheet.jpg" alt="Marksheet">
 </div>
 
 </body>
